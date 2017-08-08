@@ -1,0 +1,1 @@
+Original text from HL7 Analyst project on Codeplex by Jeremy Reagan
