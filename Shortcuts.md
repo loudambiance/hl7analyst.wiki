@@ -1,6 +1,6 @@
-#Keyboard Shortcut Keys
+# Keyboard Shortcut Keys
 
-##Message Display Form
+## Message Display Form
 
 CTRL + O: Displays the Open File(s) dialog box.
 
@@ -42,18 +42,18 @@ F1: Opens the online documentation on CodePlex. (As of Beta Patch Release 1)
 
 CTRL + F1: Displays the About box.
 
-##Search Form
+## Search Form
 
 CTRL + ENTER: Executes the search.
 
-##Search Query Builder Form
+## Search Query Builder Form
 
 CTRL + ENTER: Closes the Search Query Builder form and sets the HAQL to the Search form.
 
-##Custom Report Form
+## Custom Report Form
 
 CTRL + S: Opens the Save Report dialog box.
 
-##Filled Fields Form
+## Filled Fields Form
 
 CTRL + S: Opens the Save Report dialog box.
